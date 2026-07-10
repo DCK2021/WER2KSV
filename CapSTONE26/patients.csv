@@ -1,0 +1,51 @@
+patient_id,name,dob,phone,email,insurance_provider,insurance_member_id
+P0001,,03-09-1964,555-3286,amara.chen@example.com,Meridian Care,INS-14165
+P0002,Marcus Tanaka,03-05-1985,555-4257,marcus.tanaka@example.com,Cascade Health Partners,INS-87236
+P0003,Diego Lindqvist,28-01-2008,555-7924,diego.lindqvist@example.com,Golden State Senior Plan,INS-54118
+P0004,Liam Tanaka,16-03-1972,555-5333,liam.tanaka@example.com,Union Care Insurance,INS-59615
+P0005,Fatima Larsen,25-05-1996,555-6925,fatima.larsen@example.com,Meridian Care,
+P0006,Isabella Aziz,27-02-1947,555-2654,isabella.aziz@example.com,Union Care Insurance,INS-57819
+P0007,Wei Silva,15-02-2000,555-2169,wei.silva@example.com,Golden State Senior Plan,INS-42087
+P0008,Wei Fischer,01-06-1997,555-4598,wei.fischer@example.com,BlueSky Health,INS-14207
+P0009,Hannah Patel,05-12-1958,555-6155,hannah.patel@example.com,Union Care Insurance,INS-94259
+P0010,Sam Okafor,15-02-1962,555-9830,sam.okafor@example.com,Cascade Health Partners,INS-62350
+P0011,Lucas Ruiz,29-05-1952,555-2489,lucas.ruiz@example.com,Meridian Care,
+P0012,Wei Lindqvist,04-07-1993,,wei.lindqvist@example.com,Union Care Insurance,INS-82512
+P0013,Priya Osei,27-02-2001,555-5371,priya.osei@example.com,,
+P0014,Tariq Rahman,12-10-2004,555-5315,tariq.rahman@example.com,Golden State Senior Plan,INS-23947
+P0015,Amara Cohen,18-07-1985,555-3504,amara.cohen@example.com,Golden State Senior Plan,INS-79514
+P0016,Priya Kowalski,30-09-1941,,priya.kowalski@example.com,Pacific Wellness Group,INS-41571
+P0017,Layla Tanaka,07-08-1983,555-9727,layla.tanaka@example.com,Golden State Senior Plan,INS-82063
+P0018,Wei Bergman,02-06-1994,555-4470,wei.bergman@example.com,Horizon Family Plan,INS-62296
+P0019,Priscilla Suzuki,07-06-1986,555-5061,priscilla.suzuki@example.com,,
+P0020,Felix Ruiz,23-08-1940,,felix.ruiz@example.com,Horizon Family Plan,
+P0021,Aiko Sato,15-02-1986,555-8953,aiko.sato@example.com,Golden State Senior Plan,INS-84847
+P0022,Layla Adeyemi,07-06-1982,555-4119,,Cascade Health Partners,INS-63883
+P0023,Sam Sato,29-05-2000,555-2612,,,INS-24322
+P0024,Ethan Novak,31-03-1980,555-4006,ethan.novak@example.com,Horizon Family Plan,INS-19880
+P0025,Ingrid Lindqvist,16-05-1989,,ingrid.lindqvist@example.com,BlueSky Health,INS-40982
+P0026,Wei Kimura,06-03-1959,555-1960,wei.kimura@example.com,BlueSky Health,INS-44760
+P0027,Sam Cohen,15-07-2005,555-8973,sam.cohen@example.com,Pacific Wellness Group,INS-17665
+P0028,Owen Nowak,07-02-2007,555-1821,owen.nowak@example.com,Golden State Senior Plan,
+P0029,Keiko Tanaka,23-02-1946,555-4853,keiko.tanaka@example.com,Horizon Family Plan,INS-15209
+P0030,Jack Tanaka,12-05-1992,555-6183,jack.tanaka@example.com,Horizon Family Plan,INS-51180
+P0031,Ethan Bergman,04-04-2000,555-8491,ethan.bergman@example.com,Meridian Care,
+P0032,Jack Haddad,28-07-1946,555-9288,jack.haddad@example.com,,INS-42018
+P0033,Lucas Cohen,25-09-1988,555-9666,,Pacific Wellness Group,INS-23577
+P0034,Noah Bergman,08-08-1949,555-3546,noah.bergman@example.com,Horizon Family Plan,INS-36685
+P0035,Hassan Suzuki,05-05-1985,555-1832,,Cascade Health Partners,INS-15778
+P0036,Priya Zhang,26-02-1997,555-3647,priya.zhang@example.com,Cascade Health Partners,INS-24663
+P0037,James Barros,16-05-1953,555-7049,james.barros@example.com,Golden State Senior Plan,INS-15482
+P0038,Ravi Silva,31-07-1943,555-4441,ravi.silva@example.com,Meridian Care,INS-83385
+P0039,Maya Kowalski,28-03-1961,555-3900,maya.kowalski@example.com,BlueSky Health,
+P0040,Yusuf Lindqvist,06-02-2000,555-5065,yusuf.lindqvist@example.com,Meridian Care,INS-15075
+P0041,Nadia Ruiz,18-04-1981,555-4728,nadia.ruiz@example.com,Horizon Family Plan,INS-46517
+P0042,James Aziz,20-07-1997,555-9785,james.aziz@example.com,BlueSky Health,
+P0043,Mei Rahman,25-10-1963,,mei.rahman@example.com,,INS-51114
+P0044,Tariq Kowalski,17-05-1950,555-4114,tariq.kowalski@example.com,Cascade Health Partners,
+P0045,Ruth Osei,25-07-2006,555-4228,ruth.osei@example.com,Meridian Care,INS-53279
+P0046,Jack Zhang,07-03-1951,555-5920,jack.zhang@example.com,Cascade Health Partners,INS-48752
+P0047,Felix Okafor,27-08-1999,555-3851,felix.okafor@example.com,Pacific Wellness Group,INS-10053
+P0048,Ravi Cohen,12-01-1992,555-6279,ravi.cohen@example.com,Union Care Insurance,INS-77000
+P0049,Nadia Lindqvist,09-01-2006,555-2389,nadia.lindqvist@example.com,,
+P0050,Sana Ruiz,26-02-1960,555-3414,,Horizon Family Plan,INS-90120

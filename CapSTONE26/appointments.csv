@@ -1,0 +1,71 @@
+appointment_id,patient_id,date,time,reason,status,created_at
+A0001,P0050,10-07-2026,2:00 PM,Routine bloodwork review,completed,04-07-2026
+A0002,P0046,30-07-2026,2:00 PM,Sprained ankle,completed,21-07-2026
+A0003,P0042,06-07-2026,2:00 PM,Sprained ankle,completed,23-06-2026
+A0004,P0045,04-08-2026,3:30 PM,Sprained ankle,booked,23-06-2026
+A0005,P0030,14-07-2026,3:30 PM,Anxiety and sleep concerns,cancelled,04-07-2026
+A0006,P0021,03-08-2026,3:30 PM,New patient intake,cancelled,29-07-2026
+A0007,P0029,16-07-2026,2:30 PM,Vaccination appointment,completed,13-07-2026
+A0008,P0049,21-07-2026,11:30 AM,Joint pain evaluation,completed,16-07-2026
+A0009,P0041,21-07-2026,2:30 PM,Persistent cough,booked,28-06-2026
+A0010,P0019,21-07-2026,1:00 PM,Post-surgery follow-up,cancelled,28-06-2026
+A0011,P0006,14-07-2026,11:00 AM,Migraine consultation,booked,24-06-2026
+A0012,P0010,10-07-2026,2:00 PM,Post-surgery follow-up,cancelled,03-07-2026
+A0013,P0030,09-07-2026,2:00 PM,Migraine consultation,cancelled,26-06-2026
+A0014,P0045,07-07-2026,2:30 PM,Annual physical,completed,02-07-2026
+A0015,P0020,30-07-2026,3:30 PM,Anxiety and sleep concerns,cancelled,16-07-2026
+A0016,P0015,06-08-2026,11:30 AM,New patient intake,completed,04-07-2026
+A0017,P0002,30-07-2026,2:00 PM,Skin rash evaluation,completed,11-07-2026
+A0018,P0009,14-08-2026,9:00 AM,Migraine consultation,cancelled,24-07-2026
+A0019,P0037,07-07-2026,2:00 PM,General checkup,completed,22-06-2026
+A0020,P0012,09-07-2026,2:00 PM,Post-surgery follow-up,completed,28-06-2026
+A0021,P0030,27-07-2026,11:30 AM,New patient intake,completed,14-07-2026
+A0022,P0006,05-08-2026,3:30 PM,Follow-up on medication refill,completed,21-06-2026
+A0023,P0015,10-07-2026,9:00 AM,Sprained ankle,completed,21-06-2026
+A0024,P0002,14-08-2026,11:00 AM,General checkup,completed,29-06-2026
+A0025,P0043,13-07-2026,11:00 AM,Vaccination appointment,booked,08-07-2026
+A0026,P0017,29-07-2026,4:00 PM,Minor burn follow-up,booked,30-06-2026
+A0027,P0046,13-07-2026,11:30 AM,Recurring lower back pain,cancelled,25-06-2026
+A0028,P0002,11-08-2026,2:00 PM,Migraine consultation,booked,02-08-2026
+A0029,P0013,10-07-2026,11:00 AM,Recurring lower back pain,booked,08-07-2026
+A0030,P0050,13-08-2026,9:30 AM,Routine bloodwork review,booked,10-08-2026
+A0031,P0023,29-07-2026,3:30 PM,Post-surgery follow-up,booked,24-06-2026
+A0032,P0027,06-08-2026,2:00 PM,Diabetes management check-in,booked,26-06-2026
+A0033,P0030,15-07-2026,10:00 AM,Joint pain evaluation,booked,03-07-2026
+A0034,P0018,14-08-2026,3:30 PM,Sinus congestion,completed,10-08-2026
+A0035,P0028,12-08-2026,1:00 PM,Sprained ankle,booked,07-07-2026
+A0036,P0018,03-08-2026,2:30 PM,Routine bloodwork review,cancelled,05-07-2026
+A0037,P0043,30-07-2026,9:00 AM,Sinus congestion,completed,11-07-2026
+A0038,P0012,06-08-2026,1:00 PM,Fatigue and low energy,completed,03-07-2026
+A0039,P0018,13-08-2026,11:30 AM,Anxiety and sleep concerns,booked,03-08-2026
+A0040,P0034,21-07-2026,2:00 PM,Sinus congestion,cancelled,13-07-2026
+A0041,P0049,21-07-2026,2:30 PM,Sinus congestion,completed,12-07-2026
+A0042,P0002,24-07-2026,2:00 PM,Sprained ankle,completed,04-07-2026
+A0043,P0043,12-08-2026,2:30 PM,Anxiety and sleep concerns,cancelled,13-07-2026
+A0044,P0023,10-08-2026,1:00 PM,Vaccination appointment,completed,11-07-2026
+A0045,P0020,22-07-2026,9:30 AM,Blood pressure recheck,completed,04-07-2026
+A0046,P0008,17-07-2026,11:00 AM,Sinus congestion,completed,26-06-2026
+A0047,P0047,12-08-2026,3:30 PM,Minor burn follow-up,completed,07-08-2026
+A0048,P0007,24-07-2026,1:00 PM,Skin rash evaluation,completed,04-07-2026
+A0049,P0001,14-07-2026,9:00 AM,Follow-up on medication refill,cancelled,28-06-2026
+A0050,P0019,14-07-2026,2:30 PM,Recurring lower back pain,booked,10-07-2026
+A0051,P0037,24-07-2026,2:30 PM,Vaccination appointment,completed,20-07-2026
+A0052,P0012,09-07-2026,2:30 PM,Recurring lower back pain,booked,28-06-2026
+A0053,P0026,06-08-2026,4:00 PM,Follow-up on medication refill,completed,24-06-2026
+A0054,P0010,11-08-2026,9:30 AM,Sprained ankle,booked,09-07-2026
+A0055,P0036,13-08-2026,4:00 PM,Sprained ankle,cancelled,28-07-2026
+A0056,P0025,03-08-2026,11:30 AM,Routine bloodwork review,completed,18-07-2026
+A0057,P0020,11-08-2026,9:00 AM,Minor burn follow-up,booked,29-07-2026
+A0058,P0007,22-07-2026,10:00 AM,Sprained ankle,completed,25-06-2026
+A0059,P0036,10-07-2026,9:00 AM,New patient intake,completed,25-06-2026
+A0060,P0045,13-08-2026,11:30 AM,Follow-up on medication refill,completed,20-07-2026
+A0061,P0019,24-07-2026,9:30 AM,Sprained ankle,completed,19-07-2026
+A0062,P0041,12-08-2026,11:00 AM,New patient intake,booked,01-08-2026
+A0063,P0035,20-07-2026,10:00 AM,Fatigue and low energy,completed,10-07-2026
+A0064,P0005,09-07-2026,11:30 AM,Minor burn follow-up,booked,25-06-2026
+A0065,P0037,24-07-2026,9:30 AM,Vaccination appointment,booked,18-07-2026
+A0066,P0020,31-07-2026,3:30 PM,Anxiety and sleep concerns,completed,07-07-2026
+A0067,P0029,13-08-2026,2:00 PM,Post-surgery follow-up,cancelled,22-06-2026
+A0068,P0017,07-07-2026,11:00 AM,Routine bloodwork review,cancelled,22-06-2026
+A0069,P0002,23-07-2026,10:00 AM,Sinus congestion,cancelled,22-06-2026
+A0070,P0042,03-08-2026,10:00 AM,Routine bloodwork review,completed,07-07-2026

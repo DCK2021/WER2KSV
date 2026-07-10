@@ -1,0 +1,130 @@
+/* ============================================================
+   ANALYTICS PAGE STYLES
+   ============================================================ */
+
+.analytics-page {
+  padding: 32px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* ---- Overview Cards ---- */
+.analytics-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.analytics-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.analytics-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+.analytics-card.accent-purple::after { background: var(--primary); }
+.analytics-card.accent-cyan::after { background: var(--secondary); }
+.analytics-card.accent-green::after { background: var(--accent-green); }
+.analytics-card.accent-amber::after { background: var(--accent-amber); }
+
+.analytics-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.analytics-value {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+.analytics-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* ---- Charts Grid ---- */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.chart-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+.chart-container h3 {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+}
+
+.chart-container.full-width {
+  margin-bottom: 24px;
+}
+
+/* ---- Mini Progress Bar ---- */
+.mini-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 200px;
+}
+.mini-bar-fill {
+  height: 8px;
+  border-radius: 4px;
+  flex: 1;
+  background: var(--primary);
+  position: relative;
+}
+.mini-bar span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  min-width: 36px;
+}
+
+/* Override Recharts tooltip styles for dark theme */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+.recharts-default-tooltip {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .charts-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .analytics-page { padding: 20px 16px; }
+  .analytics-overview { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .analytics-overview { grid-template-columns: 1fr; }
+}

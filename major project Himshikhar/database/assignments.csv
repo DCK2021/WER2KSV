@@ -1,0 +1,11 @@
+id,title,description,course,due_date,max_marks
+1,Python Data Structures,Implement a linked list and binary search tree with insertion and deletion operations. Include unit tests.,CS201 Data Structures,2026-08-15T23:59:00,100
+2,SQL Database Design,Design a normalized database schema for an e-commerce application. Include ER diagrams and CREATE TABLE statements.,CS301 Database Systems,2026-08-20T23:59:00,80
+3,React Component Library,Build a reusable React component library with at least 5 components including forms and modals. Use proper state management.,CS401 Web Development,2026-08-25T23:59:00,100
+4,Machine Learning Classification,Implement a binary classifier using logistic regression from scratch. Compare with scikit-learn implementation on the Iris dataset.,CS450 Machine Learning,2026-09-01T23:59:00,100
+5,Network Security Analysis,Analyze the security vulnerabilities of a sample web application. Document findings and propose mitigation strategies.,CS410 Cybersecurity,2026-09-05T23:59:00,80
+6,REST API Development,Build a RESTful API for a task management system with CRUD operations and JWT authentication. Include Swagger documentation.,CS401 Web Development,2026-09-10T23:59:00,100
+7,Operating Systems Scheduling,Implement and compare FCFS and Round Robin CPU scheduling algorithms. Analyze performance with varying process loads.,CS310 Operating Systems,2026-09-15T23:59:00,75
+8,Software Design Patterns,Implement Observer and Factory design patterns in a real-world scenario. Write a report explaining your design decisions.,CS350 Software Engineering,2026-09-20T23:59:00,100
+9,Cloud Architecture Essay,Write a comprehensive essay on microservices architecture vs monolithic design. Include real-world case studies and diagrams.,CS420 Cloud Computing,2026-09-25T23:59:00,60
+10,Algorithm Complexity Analysis,Analyze the time and space complexity of sorting algorithms. Implement merge sort and quick sort with benchmarking.,CS201 Data Structures,2026-09-30T23:59:00,100

@@ -1,0 +1,16 @@
+id,assignment_id,criterion,weight,description
+1,1,Code Correctness,30,All data structure operations produce correct results with proper edge case handling
+2,1,Code Quality,25,Clean code with proper naming conventions and modular design
+3,1,Testing,20,Comprehensive unit tests covering normal and edge cases
+4,1,Documentation,15,Clear docstrings and inline comments explaining logic
+5,1,Efficiency,10,Optimal time and space complexity for all operations
+6,2,Schema Design,30,Properly normalized schema with appropriate data types and constraints
+7,2,ER Diagram,20,Complete and accurate entity-relationship diagram
+8,2,SQL Queries,30,Correct CREATE TABLE statements with foreign keys and indexes
+9,2,Documentation,20,Clear explanation of design decisions and normalization steps
+10,3,Component Quality,25,Well-structured reusable components with proper props and state management
+11,3,UI Design,25,Modern responsive design with consistent styling and animations
+12,3,Code Organization,20,Proper file structure and separation of concerns
+13,3,Functionality,20,All components work correctly with proper event handling
+14,3,Accessibility,10,ARIA labels and keyboard navigation support
+15,4,Implementation,35,Correct logistic regression implementation from scratch with gradient descent

@@ -1,0 +1,487 @@
+You are a senior full-stack software engineer and AI engineer.
+
+Build a COMPLETE working project named:
+
+AI Assignment Feedback Platform
+
+Do NOT generate pseudo code, placeholders, or incomplete files.
+
+The project must be fully runnable after installing dependencies.
+
+========================================
+PROJECT OBJECTIVE
+========================================
+
+Build a web application where students submit coding assignments or written answers.
+
+The system uses an AI API to generate rubric-based feedback.
+
+The instructor reviews the AI feedback before publishing it.
+
+The platform also provides analytics showing common mistakes across the class.
+
+The AI must ONLY provide feedback and suggestions.
+
+It must NEVER automatically assign final grades without instructor approval.
+
+========================================
+TECH STACK
+========================================
+
+Frontend
+- React (Vite)
+- React Router
+- Axios
+- CSS
+
+Backend
+- Python
+- Flask
+- Flask-CORS
+- SQLAlchemy
+
+Database
+SQLite
+
+AI
+OpenAI API
+
+Version Control
+Git
+
+========================================
+PROJECT STRUCTURE
+========================================
+
+Create the complete folder structure.
+
+frontend/
+
+backend/
+
+database/
+
+ai/
+
+docs/
+
+screenshots/
+
+presentation/
+
+README.md
+
+requirements.txt
+
+.gitignore
+
+========================================
+DATABASE TABLES
+========================================
+
+Users
+
+id
+name
+email
+password_hash
+role
+
+Assignments
+
+id
+title
+description
+course
+due_date
+max_marks
+
+Rubrics
+
+id
+assignment_id
+criterion
+weight
+description
+
+Submissions
+
+id
+assignment_id
+student_id
+filename
+filepath
+status
+submission_date
+
+Feedback
+
+id
+submission_id
+overall_score
+strengths
+improvements
+missing_criteria
+confidence
+approved
+published
+
+========================================
+SEED DATA
+========================================
+
+Generate realistic CSV files
+
+assignments.csv
+
+submissions.csv
+
+rubric.csv
+
+feedback_logs.csv
+
+Include at least
+
+10 assignments
+
+50 submissions
+
+15 rubric records
+
+50 feedback records
+
+========================================
+ROLES
+========================================
+
+Student
+
+Instructor
+
+Administrator
+
+========================================
+AUTHENTICATION
+========================================
+
+Implement login
+
+Session or JWT authentication
+
+Role-based authorization
+
+========================================
+STUDENT FEATURES
+========================================
+
+Login
+
+Dashboard
+
+View assignments
+
+Upload assignment
+
+Submission history
+
+View AI feedback
+
+View instructor feedback
+
+========================================
+INSTRUCTOR FEATURES
+========================================
+
+Dashboard
+
+Create assignment
+
+Create rubric
+
+View submissions
+
+Generate AI feedback
+
+Edit AI feedback
+
+Approve feedback
+
+Publish feedback
+
+Analytics dashboard
+
+========================================
+ADMIN FEATURES
+========================================
+
+Manage users
+
+Manage courses
+
+Manage assignments
+
+View logs
+
+========================================
+AI MODULE
+========================================
+
+Implement a complete AI service.
+
+Workflow
+
+Read uploaded assignment
+
+Extract text
+
+Read rubric
+
+Generate structured feedback
+
+Feedback format
+
+Strengths
+
+Weaknesses
+
+Missing rubric items
+
+Suggestions
+
+Confidence score
+
+The AI prompt should be stored in a separate file.
+
+========================================
+API ENDPOINTS
+========================================
+
+POST /login
+
+POST /register
+
+GET /assignments
+
+POST /assignments
+
+GET /rubrics
+
+POST /rubrics
+
+POST /submissions
+
+GET /submissions
+
+POST /feedback/generate
+
+GET /feedback/:id
+
+PUT /feedback/approve
+
+GET /analytics
+
+========================================
+ANALYTICS
+========================================
+
+Implement charts for
+
+Total submissions
+
+Average score
+
+Common mistakes
+
+Submission status
+
+Rubric performance
+
+Instructor approval rate
+
+========================================
+FRONTEND
+========================================
+
+Create modern responsive UI.
+
+Pages
+
+Landing page
+
+Login
+
+Student Dashboard
+
+Instructor Dashboard
+
+Admin Dashboard
+
+Assignment Upload
+
+Assignment Details
+
+Feedback Page
+
+Analytics Page
+
+404 Page
+
+Loading components
+
+Toast notifications
+
+========================================
+FILE UPLOAD
+========================================
+
+Support
+
+PDF
+
+DOCX
+
+TXT
+
+ZIP
+
+Store uploads locally.
+
+========================================
+VALIDATION
+========================================
+
+Validate
+
+File size
+
+File type
+
+Required fields
+
+Authentication
+
+Duplicate submission prevention
+
+========================================
+TESTING
+========================================
+
+Include
+
+Unit tests
+
+API tests
+
+Database initialization script
+
+========================================
+DOCUMENTATION
+========================================
+
+Generate
+
+README.md
+
+Installation
+
+Setup
+
+Environment variables
+
+API documentation
+
+Folder structure
+
+Architecture
+
+Future scope
+
+========================================
+ENVIRONMENT VARIABLES
+========================================
+
+Use
+
+OPENAI_API_KEY
+
+SECRET_KEY
+
+DATABASE_URL
+
+========================================
+DELIVERABLES
+========================================
+
+Generate every required file.
+
+Do not skip any implementation.
+
+Generate actual working React components.
+
+Generate actual Flask APIs.
+
+Generate SQLAlchemy models.
+
+Generate migrations.
+
+Generate AI integration.
+
+Generate seed scripts.
+
+Generate CSS.
+
+Generate package.json.
+
+Generate requirements.txt.
+
+Generate .env.example.
+
+Generate .gitignore.
+
+Generate screenshots placeholder folder.
+
+Generate presentation placeholder folder.
+
+========================================
+QUALITY
+========================================
+
+Follow clean architecture.
+
+Use reusable components.
+
+Use proper error handling.
+
+Use comments where necessary.
+
+Use REST best practices.
+
+Use secure password hashing.
+
+Use modular code.
+
+========================================
+IMPORTANT
+========================================
+
+This is NOT a demo.
+
+Do NOT leave TODOs.
+
+Do NOT leave placeholders.
+
+Generate a fully working MVP that can be cloned, installed, and run locally using:
+
+Backend
+
+pip install -r requirements.txt
+
+python app.py
+
+Frontend
+
+npm install
+
+npm run dev
+
+Ensure all modules integrate correctly and the application runs end-to-end.
